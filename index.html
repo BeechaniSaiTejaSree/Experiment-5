@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Course Enrollment Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Online Course Enrollment Management System</h2>
+
+    <label>Select Department:</label>
+
+    <select id="department" onchange="displayRecords()">
+        <option value="All">All Departments</option>
+        <option value="CSE">CSE</option>
+        <option value="IT">IT</option>
+    </select>
+
+    <h3>Student Records</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Roll Number</th>
+                <th>Course Name</th>
+                <th>Department</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentData">
+        </tbody>
+    </table>
+
+    <h3>Student Names in JavaScript</h3>
+    <p id="names"></p>
+
+    <h3>Total Enrolled in JavaScript</h3>
+    <p id="count"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
